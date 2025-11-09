@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Island+Moments&display=swap');
+@import 'tailwindcss';
+
+body{
+    background: url(./Assets/BG.png);
+}
+
+@keyframes spin-slow {
+  0% {
+    transform: rotate(360deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+
+
+/* in src/index.css (or App.css) */
+
+.font-island{ font-family: "Island Moments", cursive; }
+
+
+
